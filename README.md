@@ -75,11 +75,17 @@ flowchart TD
 打开「日历 → 记录」，切换月视图看整月安排，或在周视图选中某天安排事项、改期、补记和修正。可以按社交、学习、工作、娱乐、生活、情绪等分类筛选，也可以自定义分类、图标、颜色和标签。
 
 <details>
-<summary>查看月历、分类筛选与单日操作</summary>
+<summary>查看月度分类、筛选与周视图</summary>
 
-| 月历与事项记录 | 按分类筛选 | 周视图与改期 |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/month.jpg" alt="月历与事项记录" width="250"> | <img src="docs/screenshots/filter.jpg" alt="按分类筛选" width="250"> | <img src="docs/screenshots/week.jpg" alt="周视图与改期" width="250"> |
+在月视图里，不同颜色代表不同分类。点「全部分类」选择「学习」，就能单独查看这个月有哪些晚上安排了学习事项。
+
+| 月历与事项记录 | 月度分类一览 |
+| :---: | :---: |
+| <img src="docs/screenshots/month.jpg" alt="月历中的事项与收尾时间" width="300"> | <img src="docs/screenshots/month-categories.jpg" alt="月视图中用不同颜色区分学习、社交等事项" width="300"> |
+
+| 按分类筛选 | 周视图与改期 |
+| :---: | :---: |
+| <img src="docs/screenshots/filter.jpg" alt="选择要查看的事项分类" width="300"> | <img src="docs/screenshots/week.jpg" alt="在周视图中为事项改期" width="300"> |
 
 </details>
 
