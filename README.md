@@ -6,9 +6,11 @@ Dusk 是一款帮你减少睡前拖延的网页应用。先定下今晚准备放
 
 [一晚怎么用](#一晚怎么用) · [看懂夜晚记录](#看懂夜晚记录) · [晚安搭子](#晚安搭子) · [快速开始](#快速开始)
 
-| 目标与提醒 | 自定义分类与标签 | 月光装饰商店 |
+| 睡前清单与倒计时 | 计划后的时间分布 | 卧室与每周进度 |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/alerts.jpg" alt="目标与提醒" width="250"> | <img src="docs/screenshots/tags.jpg" alt="自定义分类与标签" width="250"> | <img src="docs/screenshots/shop.jpg" alt="月光装饰商店" width="250"> |
+| <img src="docs/screenshots/tonight.jpg" alt="睡前清单与倒计时" width="250"> | <img src="docs/screenshots/causes.jpg" alt="计划后的时间分布" width="250"> | <img src="docs/screenshots/room.jpg" alt="卧室与每周进度" width="250"> |
+
+<p align="center"><sub>手机实机截图 · 点击图片可查看大图</sub></p>
 
 ## 适合谁
 
@@ -59,11 +61,33 @@ flowchart TD
 
 在「我的 → 目标与提醒」设置每周目标、允许浮动和默认计时。准备、最后、到点、计时结束、办完后五种提醒可以分别设置。使用浏览器通知时请保持页面开启，浏览器休眠可能影响提醒。
 
+<details>
+<summary>查看计划、提醒和分类设置</summary>
+
+| 每周计划与今晚例外 | 目标与提醒 | 自定义分类与标签 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/plan.jpg" alt="每周计划与今晚例外" width="250"> | <img src="docs/screenshots/alerts.jpg" alt="目标与提醒" width="250"> | <img src="docs/screenshots/tags.jpg" alt="自定义分类与标签" width="250"> |
+
+</details>
+
 ## 看懂夜晚记录
 
 打开「日历 → 记录」，切换月视图看整月安排，或在周视图选中某天安排事项、改期、补记和修正。可以按社交、学习、工作、娱乐、生活、情绪等分类筛选，也可以自定义分类、图标、颜色和标签。
 
-切到「洞察」，按周、月、年或自定义日期范围查看。
+<details>
+<summary>查看月历、分类筛选与单日操作</summary>
+
+| 月历与事项记录 | 按分类筛选 | 周视图与改期 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/month.jpg" alt="月历与事项记录" width="250"> | <img src="docs/screenshots/filter.jpg" alt="按分类筛选" width="250"> | <img src="docs/screenshots/week.jpg" alt="周视图与改期" width="250"> |
+
+</details>
+
+切到「洞察」，按周、月、年或自定义日期范围查看。下面三张图分别回答「哪几晚达标了」「时间花在哪」「最近有没有改善」。
+
+| 每周总结 | 延误分段与时间趋势 | 早睡热力图 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/summary.jpg" alt="每周总结" width="250"> | <img src="docs/screenshots/trend.jpg" alt="延误分段与时间趋势" width="250"> | <img src="docs/screenshots/heatmap.jpg" alt="早睡热力图" width="250"> |
 
 | 想了解什么 | 怎么读 |
 | --- | --- |
@@ -83,17 +107,31 @@ flowchart TD
 
 对方能看到昵称和每日达标状态，具体事项和备注不公开。补记和修正不计入对局得分。
 
-### 用月光布置卧室
+## 用月光布置卧室
 
 「我的」展示本周进度、累计达标和最长连续记录。提前收尾得 15 月光，按时得 10，办完后 5 分钟内收尾得 8，每晚取最高一项。达到周目标另加 30，补记不发奖。攒下的月光可以换床品、窗景、绿植或小睡猫。
 
-### 调整睡前界面
+<details>
+<summary>查看好友邀请与装饰商店</summary>
+
+| 晚安搭子 · 邀请与分享范围 | 月光商店 · 奖励与兑换 |
+| :---: | :---: |
+| <img src="docs/screenshots/buddy.jpg" alt="晚安搭子邀请与分享范围" width="300"> | <img src="docs/screenshots/shop.jpg" alt="月光奖励规则与卧室装饰价格" width="300"> |
+
+</details>
+
+## 调整睡前界面
 
 选择日间、夜间或跟随系统，搭配 8 种主题、4 种字体和 4 档字号。日夜首页图片分别保存，可调整照片位置、比例、亮度、圆角和问候语。喜欢安静的界面可以隐藏图片、减少动效或关闭轻触振动。
 
-| 晚安搭子邀请 | 主题与字体 | 动效与振动 |
+<details>
+<summary>查看外观、首页图片与动效设置</summary>
+
+| 主题与字体 | 图片裁切与问候语 | 动效与振动 |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/buddy.jpg" alt="晚安搭子邀请" width="250"> | <img src="docs/screenshots/theme.jpg" alt="主题与字体" width="250"> | <img src="docs/screenshots/motion.jpg" alt="动效与振动" width="250"> |
+| <img src="docs/screenshots/theme.jpg" alt="主题与字体" width="250"> | <img src="docs/screenshots/wallpaper.jpg" alt="图片裁切与问候语" width="250"> | <img src="docs/screenshots/motion.jpg" alt="动效与振动" width="250"> |
+
+</details>
 
 ## 快速开始
 
