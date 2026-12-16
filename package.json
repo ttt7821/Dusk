@@ -1,0 +1,11 @@
+{
+  "name": "dusk-night",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test.mjs && node pair-test.mjs && node tea-test.mjs"
+  },
+  "dependencies": {"qrcode-terminal": "0.12.0"}
+}

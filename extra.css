@@ -1,0 +1,93 @@
+
+body{--bg:#f3f3f1;--card:#fff;--soft:#f3f4f3;--ink:#191a19;--sub:#646865;--accent:#151515;--mint:#60e5b0;max-width:1060px}
+body.dark{--bg:#111319;--card:#1d2027;--soft:#292d35;--ink:#f2f3f5;--accent:#eaf5f0;--sub:#b6bec6}
+body,button,input,select,h1,small,p,strong,em,.time,#theme{font-family:Inter,Manrope,system-ui,"PingFang SC","Microsoft YaHei UI",sans-serif;font-style:normal}
+strong{font-size:25px;font-weight:650;letter-spacing:-1px}
+header>div,nav button,.recent,.switch,.menu{display:flex;align-items:center;gap:12px}
+header button,#theme,.cross{background:var(--card);border-radius:50px;min-width:46px;height:46px;padding:0 13px}
+#quick{background:var(--accent);color:var(--card);font-size:23px}
+h1{font-size:clamp(24px,3vw,33px);font-weight:550;letter-spacing:-.04em}
+h2{font-size:18px}
+em{font-size:14px;letter-spacing:1px}
+article,dialog,nav,.scene,.bed{border-radius:32px;box-shadow:inset 0 1px 2px #ffffff50,0 12px 36px #13182107}
+article,dialog{padding:28px}
+article{margin:22px 0}
+button{border-radius:22px;padding:12px 20px;transition:transform .18s}
+button:active{transform:scale(.965)}
+button+button,.row button+button{margin:0}
+.primary{min-height:54px;border-radius:30px;margin:14px 0 4px}
+section article{gap:8px}
+.bed{flex:1.3;padding:0;overflow:hidden;display:grid}
+.bed .scene{height:100%;border-radius:0}
+.bed svg,section>.scene svg{height:100%;width:100%;object-fit:cover}
+.time{font-size:clamp(59px,6vw,78px);font-weight:460;font-variant-numeric:tabular-nums;letter-spacing:-4px}
+.switch{background:var(--soft);padding:5px;border-radius:36px}
+.switch button{flex:1;padding:9px}
+.switch .on,.chip:has(:checked){background:var(--mint);color:#12271f;box-shadow:0 4px 15px #56e2aa3d}
+.row{gap:12px}
+nav{padding:9px 14px;bottom:max(16px,env(safe-area-inset-bottom));border:1px solid #8881;box-shadow:0 12px 46px #18192517}
+nav button{flex-direction:column;gap:4px;font-size:13px;color:var(--sub);padding:6px}
+nav .on{background:none;font-weight:700;color:var(--ink)}
+nav .on svg{stroke-width:2.6;fill:currentColor;fill-opacity:.17}
+header #sync{font-size:12px}
+.cross{background:var(--soft);font-size:25px}
+dialog{max-height:86dvh;width:min(95vw,550px)}
+form{display:grid;gap:14px}
+form label{margin:0;min-height:48px}
+input,select{padding:13px;border-radius:16px}
+.chip{background:var(--soft);display:inline-flex;gap:7px;align-items:center;padding:8px 14px;border-radius:32px;margin:5px 9px 5px 0;min-height:43px;font-size:14px}
+.chip input{width:15px;height:15px}
+.menu{flex-wrap:wrap;justify-content:space-around}
+.menu button{background:none}
+.auth header,.auth nav,.focus header,.focus nav,.focus main>article,.focus .bed,.focus main>h1,.focus main>em{display:none}
+.auth main,.focus main{padding-top:10vh}
+.focus section{max-width:510px;margin:auto}
+.auth article{padding:38px}
+.auth h1{margin-bottom:16px}
+.auth input{width:100%}
+.auth small{margin-top:16px}
+aside:not(:empty){top:auto;bottom:110px;white-space:nowrap}
+aside button{color:var(--ink)}
+.grid .cell b{background:none;max-width:38px;border-radius:40px}
+.grid .chosen{background:transparent}
+.grid .cell.chosen b{background:var(--mint);color:#151515}
+.grid .cell.today b{background:var(--ink);color:var(--card)}
+.grid .cell.today.chosen b{box-shadow:0 0 0 3px var(--mint)}
+.grid .cell span{border-radius:14px;border:0}
+.grid .cell{min-height:102px}
+.grid .cell:hover{background:var(--soft)}
+.large,.large button:not(.time){font-size:18px}
+@media(min-width:940px){
+ main:has(#cal){display:grid;grid-template-columns:2.1fr 1fr;gap:20px;align-items:start}
+ main:has(#cal)>.row{grid-column:1/-1}
+ main:has(#cal) article{margin:0}
+ main:has(.heat){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+ main:has(.heat)>.row,main:has(.heat)>article:first-of-type{grid-column:1/-1}
+ main:has(.heat) article{margin:0}
+}
+@media(max-width:720px){
+ body{width:91%}header>div{gap:8px}header button,#theme{padding:0 10px;min-width:42px;width:auto}
+ header #sync{position:absolute;top:53px;left:5%}header{padding-bottom:28px}
+ .bed{display:block;width:100%;margin-bottom:16px}.bed .scene{margin:0}
+ section article{padding:19px;gap:4px}section p{margin:4px 0 14px}
+ .time{font-size:62px}.primary{margin-top:10px}
+ article{padding:20px}button{padding:10px 13px}.menu{align-items:stretch;flex-direction:column}
+ dialog{margin:auto auto 0;width:100%;max-width:100%;border-radius:30px 30px 0 0;padding:18px 18px max(26px,env(safe-area-inset-bottom))}
+ form label{flex-wrap:wrap;gap:8px}form input,form select{padding:10px}form label input[type=time]{max-width:39%}
+ .grid .cell{min-height:85px}
+ .row{gap:9px}#cal .row button{padding:9px}
+ .auth main{padding-top:4vh}.auth article{padding:22px}
+}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.still) .glow{animation:light 6s infinite alternate}
+ body:not(.still) .cat{transform-box:fill-box;transform-origin:bottom;animation:breathe 3s infinite alternate}
+ body:not(.still) .curtain{transform-origin:top;animation:sway 8s infinite alternate}
+ body:not(.still) dialog[open]{animation:appear .2s ease-out}
+}
+@keyframes light{from{opacity:.62}to{opacity:1}}
+@keyframes breathe{to{transform:scaleY(1.06)}}
+@keyframes sway{to{transform:skewX(.7deg)}}
+@keyframes appear{from{transform:translateY(12px);opacity:.3}}
+.still *{transition:none!important}
+.off .glow{display:none}
+
