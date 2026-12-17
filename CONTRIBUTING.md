@@ -1,6 +1,8 @@
 # 参与开发
 
-从主分支创建工作分支，用 Node.js 24 运行 `npm ci` 和 `npm test`。手动试用时请使用独立测试数据库，例如在 PowerShell 中先执行 `$env:DB = ":memory:"` 再运行 `npm start`。停止服务后，内存数据会丢失。
+线上版在 `cloudflare/` 目录中开发。使用 Node.js 24.22.0 或更新的 24.x 版本，运行 `npm ci`、`npm test` 和 `npm run build`。
+
+本机版在仓库根目录开发。用 Node.js 24 运行 `npm ci` 和 `npm test`。手动试用时请使用独立测试数据库，例如在 PowerShell 中先执行 `$env:DB = ":memory:"` 再运行 `npm start`。停止服务后，内存数据会丢失。
 
 修复问题时请附上能复现问题的测试。修改事件结构时，验证旧记录在重启后仍能回放。修改界面时，检查窄屏和夜间模式，截图使用虚构数据。
 
